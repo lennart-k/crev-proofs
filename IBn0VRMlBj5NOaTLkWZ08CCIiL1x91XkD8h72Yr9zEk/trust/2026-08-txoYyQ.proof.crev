@@ -72,3 +72,20 @@ trust: high
 OKR0TdnplEZNm_UkAmdZcWvbXU7wVKcJHRRNT84P0Ig_N8e6JmlBxsJD4aGliG3CF7mQ3SMWm31EgjmUtvxcDw
 ----- END CREV PROOF -----
 
+----- BEGIN CREV PROOF -----
+kind: trust
+version: -1
+date: 2026-08-30T11:06:16.538723706+02:00
+from:
+  id-type: crev
+  id: IBn0VRMlBj5NOaTLkWZ08CCIiL1x91XkD8h72Yr9zEk
+  url: https://github.com/lennart-k/crev-proofs
+ids:
+- id-type: crev
+  id: VylyTuk8CMGqIxgHixWaqfiUn3xZyzOA1wFrQ0sR1As
+  url: https://github.com/BurntSushi/crev-proofs
+trust: high
+----- SIGN CREV PROOF -----
+DVS_HmR9ce-bF0OaQEEBoGuZpQ5pSMX_YptuELzqcpvDqs2d9bI5sXpLYY0KLUMOSHQ4nD-ARUa4srNo10SFDg
+----- END CREV PROOF -----
+
